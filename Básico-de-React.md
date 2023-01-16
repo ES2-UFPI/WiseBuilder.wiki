@@ -73,7 +73,7 @@ import React from 'react';
 class Botao extends React.Component {
   render() {
     return (
-       <button>
+       <button className="botao">
            Botão
        </button>
     )
@@ -87,9 +87,9 @@ export default Botao;
 * **Componentes de Função:**
 
 ```
-function Lista() {
+function Lista(props) {
   return (
-    <aside>
+    <aside className="lista" onClick={props.onClick}>
       <h2> Estudos do dia </h2>
       <ul>
         <li>
