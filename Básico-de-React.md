@@ -96,7 +96,7 @@ function Lista(props) {
           Olá
         </li>
         <li>
-          Mundo
+          {props.value}
         </li>
       </ul>
     </aside>
