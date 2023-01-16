@@ -65,7 +65,7 @@ Uma solução **DDD**, pode ser divididas em quatro camadas principais:
 
 ### Diagrama de Implantação
 
-![](https://i.imgur.com/FyTQHMk.png)
+![](https://i.imgur.com/EpFbUJL.png)
 
 
 A implantação foi dividida em três nós, o nó Cliente, com o qual o usuário interage diretamente, e que se comunica com a API via  HTTP, enquanto esta o responde também via HTTP. Por sua vez, o nó Servidor de Aplicação comunica-se com o Servidor de Banco de Dados via TCP\IP.  
