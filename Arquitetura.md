@@ -2,7 +2,7 @@
 
 ### Diagrama de Componentes
 
-![](https://i.imgur.com/JflQ45W.png)
+![](https://i.imgur.com/ByKcGvb.png)
 
 
 ### Arquitetura em Camadas
