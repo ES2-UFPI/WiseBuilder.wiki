@@ -43,17 +43,17 @@ Após a criação do projeto, seguimos para o arquivo **App.tsx**, localizado em
 
 Ao abrir o arquivo, modificamos o código dele para 
 
-```
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        Hello world!
-      </header>
-    </div>
-  );
-}
-```
+
+> function App() {
+>   return (
+>     <div className="App">
+>       <header className="App-header">
+>         Hello world!
+>       </header>
+>     </div>
+>   );
+> }
+
 
 Como o React utiliza das tags HTML e CSS para compor e estilizar sua UI, com essas mudanças acima, estamos modificando o conteúdo exibido da página para "Hello wolrd!". Criando assim, o nosso projeto Hello world, como mostrado abaixo.
 
