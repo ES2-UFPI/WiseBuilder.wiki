@@ -19,7 +19,7 @@
 | Data de Término| 01/03/2022|
 | Total de Pontos | ... |
 | Duração | 10 dias |
-| Líder | ... |
+| Líder | [João Victor Melo](https://github.com/m3l4o) |
 
 ## Papéis
 | Papel | Nome |
