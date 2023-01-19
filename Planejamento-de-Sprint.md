@@ -32,16 +32,15 @@
 ## História Planejada do Sprint
 | Backlog Item| Funcionalidade | Atividade | Descrição da Atividade | Issues | Pontos | Finalizada |
 |---| :----------------| :-----------| :-----------------------|:-------------|-----| ----- |
-| ... | ... | ... | ... | ... | ... | ... |
-<!--- 
-|   1  | Gerenciamento de Componentes | Criar Entidade Componente| Criar entidade Componente, com atributos e métodos necessários para representar um componente, incluindo seus dados técnicos. | [issue]()| X | [] |
-| 2  | Gerenciamento de Componentes | Criar repositório de Componente | Criar repositório de Componente, responsável por encapsular operações de banco de dados relacionadas a componentes, incluindo suas inserção, remoção e atualização. |  [issue]()| X | [] |
-|3 | Gerenciamento de Componentes | Criar teste unitário | Criar teste unitário para validar as funcionalidades de gerenciamento de componentes.| [issue]()| X | [] |
-| 4 | Gerenciamento de Componentes  | Criar interface de gerenciamento de componentes | Criar interface de gerenciamento de componentes, permitindo aos usuários inserir remover e atualizar componentes. | [issue]()| X | [] |
-| 5 |  Gerenciamento de Componentes | Criar endpoints da API REST | Criar endpoints da API REST para gerenciamento de componentes, permitindo a interação entre a página web e o banco de dados |[issue]()| X | [] |
-| 6 | Atualização de Dados Voláteis dos Componentes | Criar entidade Scraper | Criar entidade Scraper, com atributos e métodos necessários para representar um Scraper. | [issue]()| X | [] |
-| 7 | Atualização de Dados Voláteis dos Componentes | Criar classes de teste unitário | Criar classes de teste unitário para validar a funcionalidade de atualização de dados voláteis. | [issue]()| X | [] |
-| 8 | Atualização de Dados Voláteis dos Componentes | Criar endpoints da API REST | Criar endpoints da API REST para atualização de dados voláteis, permitindo a interação entre a página web e o banco de dados. | [issue]()| X | [] | -->
+|0|Estruturação do projeto|Estruturar pastas de projeto|Criação de pastas relacionadas à arquitetura utilizada.|[issue]()|0|[]|
+|   1  | Gerenciamento de Componentes | Criar Entidade Componente| Criar entidade Componente, com atributos e métodos necessários para representar um componente, incluindo seus dados técnicos. | [issue]()| 1 | [] |
+| 1  | Gerenciamento de Componentes | Criar repositório de Componente | Criar repositório de Componente, responsável por encapsular operações de banco de dados relacionadas a componentes, incluindo suas inserção, remoção e atualização. |  [issue]()| 2 | [] |
+|1| Gerenciamento de Componentes | Implementar persistência de Componentes | Implementação das interfaces de acesso ao banco de dados definidas no repositório de Componente. | [issue]() | 2 | [] |
+|1 | Gerenciamento de Componentes | Criar teste unitário | Criar teste unitário para validar as funcionalidades de gerenciamento de componentes.| [issue]()| 4 | [] |
+|1 | Gerenciamento de Componentes  | Criar interface de gerenciamento de componentes | Criar interface de gerenciamento de componentes, permitindo inserir remover e atualizar componentes. | [issue]()| 4 | [] |
+| 2 | Atualização de Dados Voláteis dos Componentes | Criar entidade Scraper | Criar entidade Scraper, com atributos e métodos necessários para representar um Scraper. | [issue]()| 1 | [] |
+| 2 | Atualização de Dados Voláteis dos Componentes | Criar serviço de orquestração de scraping| Criar serviço de orquestração de scraping, responsável por gerenciar requisições, respostas e contornar medidas antirobô | [issue]()| 6 | [] |
+
 
 
 ## Avaliação do Desempenho
