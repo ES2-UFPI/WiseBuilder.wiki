@@ -17,7 +17,7 @@
 |:--- |:--- |
 | Data de Início | 23/01/2022|
 | Data de Término| 01/03/2022|
-| Total de Pontos | 20 |
+| Total de Pontos | 23 |
 | Duração | 10 dias |
 | Líder | [João Victor Melo](https://github.com/m3l4o) |
 
@@ -37,6 +37,7 @@
 | 1  | Gerenciamento de Componentes | Criar repositório de Componente | Criar repositório de Componente, responsável por encapsular operações de banco de dados relacionadas a componentes, incluindo suas inserção, remoção e atualização. |  [#3](https://github.com/ES2-UFPI/WiseBuilder/issues/3)| 2 | <ul><li>[ ] </li></ul>|
 |1| Gerenciamento de Componentes | Implementar persistência de Componentes | Implementação das interfaces de acesso ao banco de dados definidas no repositório de Componente. | [#4](https://github.com/ES2-UFPI/WiseBuilder/issues/4) | 2 | <ul><li>[ ] </li></ul>|
 |1 | Gerenciamento de Componentes | Criar teste unitário | Criar teste unitário para validar as funcionalidades de gerenciamento de componentes.| [#5](https://github.com/ES2-UFPI/WiseBuilder/issues/5)| 4 | <ul><li>[ ] </li></ul> |
+|   1  | Gerenciamento de Componentes | Criar endpoints da API REST para gerenciamento de componentes| Criar endpoints da API REST para gerenciamento de componentes, permitindo a interação entre a página web e o banco de dados. | [#9](https://github.com/ES2-UFPI/WiseBuilder/issues/9)| 3 |  <ul><li>[ ] </li></ul> |
 |1 | Gerenciamento de Componentes  | Criar interface de gerenciamento de componentes | Criar interface de gerenciamento de componentes, permitindo inserir remover e atualizar componentes. | [#6](https://github.com/ES2-UFPI/WiseBuilder/issues/6)| 4 | <ul><li>[ ] </li></ul> |
 | 2 | Atualização de Dados Voláteis dos Componentes | Criar entidade Scraper | Criar entidade Scraper, com atributos e métodos necessários para representar um Scraper. | [#7](https://github.com/ES2-UFPI/WiseBuilder/issues/7)| 1 | <ul><li>[ ] </li></ul> |
 | 2 | Atualização de Dados Voláteis dos Componentes | Criar serviço de orquestração de scraping| Criar serviço de orquestração de scraping, responsável por gerenciar requisições, respostas e contornar medidas antirobô | [#8](https://github.com/ES2-UFPI/WiseBuilder/issues/8)| 6 | <ul><li>[ ] </li></ul>|
