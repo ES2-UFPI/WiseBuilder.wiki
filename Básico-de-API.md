@@ -33,7 +33,7 @@ Em seguida é necessário instalar o framework flask:
 > Essa instalação é feita a partir do pip, o gerenciador de pacotes python.
 
 ```
-pip install flask flask_restful
+pip install flask flask_restx
 ```
 
 Pronto, agora já temos tudo o que é necessário para criar a aplicação.
