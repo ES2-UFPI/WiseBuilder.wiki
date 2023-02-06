@@ -7,6 +7,9 @@
 | Data | Versão | Descrição | Ator
 | --- | --- | --- | ---|
 | 18/01/2022 | 0.1 | Sprint 1: Planejamento | [João Victor Melo](https://github.com/m3l4o) |
+| 02/02/2022 | 0.2 | Sprint 1: Review       | [João Victor Melo](https://github.com/m3l4o) |
+| 06/02/2022 | 0.3 | Sprint 1: Retrospective| [João Victor Melo](https://github.com/m3l4o) |
+
 
 
 
@@ -70,16 +73,17 @@
 - [ ] Criação do Serviço de Orquestração de Scraping.
 
 ## Sprint Retrospective
-
 ### Problemas
 
-- ...
+- Divisão equivocada das atividades, grandes e interdependentes.
+- A fraca padronização de escrita de código.
+- O trabalho para implementação da arquitetura foi mal estimado.
+- Pouca comunicação entre os membros do grupo.
 
 ### Ações
-
-- ...
-
-
+- Adoção de ferramentas de verificação de qualidade de código automáticas.
+- Melhor coordenação no uso das ferramentas de comunicação.
+- Maior esforço na subdivisão de funcionalidades, considerando sua relevância para os fluxos de uso da aplicação, bem como sua distribuição entre os membros.
 ***
 
 # 2º Iteração
