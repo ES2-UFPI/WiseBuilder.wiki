@@ -19,7 +19,7 @@
 ## Informações do Sprint
 | Descrição | Valor |
 |:--- |:--- |
-| Data de Início | 23/01/2022|
+| Data de Início | 24/01/2022|
 | Data de Término| 02/02/2022|
 | Total de Pontos | 27 |
 | Duração | 10 dias |
