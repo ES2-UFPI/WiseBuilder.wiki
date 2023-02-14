@@ -95,7 +95,7 @@
 | Data de Início | 16/02/2022|
 | Data de Término| 02/03/2022|
 | Total de Pontos | 36 |
-| Duração | 10 dias |
+| Duração | 14 dias |
 | Líder | [Vítor Melo Lopes](https://github.com/vitin-m) |
 
 ## Papéis
