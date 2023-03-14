@@ -10,7 +10,7 @@
 | 02/02/2022 | 0.2 | Sprint 1: Review       | [João Victor Melo](https://github.com/m3l4o) |
 | 06/02/2022 | 0.3 | Sprint 1: Retrospective| [João Victor Melo](https://github.com/m3l4o) |
 | 06/02/2022 | 0.4 | Sprint 2: Planejamento | [João Victor Melo](https://github.com/m3l4o) |
-
+| 13/03/2022 | 0.5 | Sprint 3: Planejamento | [Wesley Vitor](https://github.com/alpha11000) |
 
 
 
