@@ -119,6 +119,6 @@ Como na criação do projeto definimos o npm para gerenciar os pacotes, a execu�
 
 Logo, executamos `npm install` e depois `npm start`. 
 
-Com o uso do framework next.js, agora utilizamos o comando 'npm run dev' em vez de 'npm start'
+Com o uso do framework next.js, agora utilizamos o comando `npm run dev` em vez de `npm start`
 
 O npm automaticamente irá baixar e instalar os pacotes necessários para executar a aplicação.
