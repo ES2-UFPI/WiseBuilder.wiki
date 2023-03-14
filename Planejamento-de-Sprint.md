@@ -159,5 +159,42 @@
 - Maior foco na derivação de tarefas menores e mais focadas.
 
 # 3º Iteração
-...
+
+## Informações do Sprint
+| Descrição | Valor |
+|:--- |:--- |
+| Data de Início | 16/03/2023|
+| Data de Término| 28/03/2023|
+| Total de Pontos | 61 |
+| Duração | 12 dias |
+| Líder | [Wesley Vitor](https://github.com/alpha11000) |
+
+## Papéis
+| Papel | Nome |
+|:---|:---|
+| Desenvolvedor e Avaliador |[João Victor Melo](https://github.com/m3l4o)|
+| Desenvolvedor e Avaliador |[Lucas Bandeira](https://github.com/Lucasbanmir)|
+| Desenvolvedor e Avaliador |[Vitor Melo](https://github.com/vitin-m)|
+| Desenvolvedor e Avaliador |[Wesley Vitor](https://github.com/alpha11000)|
+| Desenvolvedor e Avaliador |[Tabita Ribeiro](https://github.com/tabitaribeiro)|
+
+## História Planejada do Sprint
+| Backlog Item| Funcionalidade | Atividade | Descrição da Atividade | Issues | Pontos | Finalizada |
+|---| :----------------| :-----------| :-----------------------|:-------------|-----| ----- |
+|1| Gerenciamento de Componentes| Integração com a API. | Integração da API de gerenciamento de componentes com o *Front-End* da aplicação. | [#22](https://github.com/ES2-UFPI/WiseBuilder/issues/22)| 2 |<ul><li> [ ] </li></ul>  
+|3| Busca de Componente | Criar serviço de interpretação de *string* de busca. | Criar serviço de tokenização e interpretação da *string* de busca. | [#30](https://github.com/ES2-UFPI/WiseBuilder/issues/30)| 6 |<ul><li> [ ] </li></ul>  
+|3| Busca de Componente | Configuração da API para o serviço de busca. | Criação de *endpoints* para a funcionalidade de busca de componentes. | [#31](https://github.com/ES2UFPI/WiseBuilder/issues/31)| 2 |<ul><li> [ ] </li></ul>  
+|3| Busca de Componente | Criação da interface de busca. | Criar tela de listagem dos resultados da busca. | [#32](https://github.com/ES2-UFPI/WiseBuilder/issues/32)| 6 |<ul><li> [ ] </li></ul>  
+|3| Busca de Componente | Criação da interface de componente. | Criar tela de componente. | [#33](https://github.com/ES2-UFPI/WiseBuilder/issues/33)| 4 |<ul><li> [ ] </li></ul>  
+|4| Seleção de Componentes | Verificação de Compatibilidade | Verficar as compatibilidades entre os componentes selecionados | [#51](https://github.com/ES2-UFPI/WiseBuilder/issues/51)| 4 |<ul><li> [ ] </li></ul>  
+|5| Seleção de Componentes | Criação da interface de seleção de componentes. | Criar tela para seleção de componentes.| [#53](https://github.com/ES2-UFPI/WiseBuilder/issues/53)| 7 |<ul><li> [ ] </li></ul>  
+|5| Sugestão de Componentes | Criação do serviço de sugestão de componentes. | Criar o serviço que indique os melhores componentes de acordo com uma finalidade e orçamento. | [#52](https://github.com/ES2-UFPI/WiseBuilder/issues/52)| 4 |<ul><li> [ ] </li></ul>  
+|5| Sugestão de Componentes | Configuração da API para serviço de sugestão de componentes. | Criar enpoints para as funcionalidades de sugestão de componentes. | [#59](https://github.com/ES2-UFPI/WiseBuilder/issues/59)| 8 |<ul><li> [ ] </li></ul>  
+|6| Cadastro de Usuários | Criação do serviço de cadastro e acesso à usuários. | Criar serviço para realizar operações de cadastro e acesso à usuários. | [#54](https://github.com/ES2-UFPI/WiseBuilder/issues/54)| 3 |<ul><li> [ ] </li></ul>  
+|6| Cadastro de Usuários | Configuração da API para operações com usuários. | Criar endpoints para operações com usuários | [#55](https://github.com/ES2-UFPI/WiseBuilder/issues/55)| 4 |<ul><li> [ ] </li></ul>  
+|6| Cadastro de Usuários | Criação de interface de cadastro e login de usuários. | Criar telas para realização de cadastro e login de usuários. | [#56](https://github.com/ES2-UFPI/WiseBuilder/issues/56)| 2 |<ul><li> [ ] </li></ul>  
+|7| Gerenciamento de favoritos | Criação do serviço de gerenciamento de favoritos. | Criar do serviço que permita adicionar, remover e acessar favoritos. | [#57](https://github.com/ES-2UFPI/WiseBuilder/issues/57)| 3 |<ul><li> [ ] </li></ul>  
+|7| Gerenciamento de favoritos | Configuração da API para o gerenciamento de favoritos. | Criar endpoints para a funcionalidade de gerenciamento de favoritos. | [#60](https://github.com/ES2-UFPI/WiseBuilder/issues/58)| 3 |<ul><li> [ ] </li></ul>  
+|7| Gerenciamento de favoritos | Criação de interface de gerenciamento de favoritos. | Criar tela que permita ao usuário listar, acessar e deletar seus componentes favoritados. | [#58](https://github.com/ES2-UFPI/WiseBuilder/issues/60)| 3 |<ul><li> [ ] </li></ul>  
+
 
