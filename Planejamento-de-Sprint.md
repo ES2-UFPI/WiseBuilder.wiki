@@ -197,4 +197,43 @@
 |7| Gerenciamento de favoritos | Configuração da API para o gerenciamento de favoritos. | Criar endpoints para a funcionalidade de gerenciamento de favoritos. | [#60](https://github.com/ES2-UFPI/WiseBuilder/issues/58)| 3 |<ul><li> [ ] </li></ul>  
 |7| Gerenciamento de favoritos | Criação de interface de gerenciamento de favoritos. | Criar tela que permita ao usuário listar, acessar e deletar seus componentes favoritados. | [#58](https://github.com/ES2-UFPI/WiseBuilder/issues/60)| 3 |<ul><li> [ ] </li></ul>  
 
+## Avaliação do Desempenho
+| Membro | Desempenho | Avaliação
+|:---|:---|:---|
+| [João Victor Melo](https://github.com/m3l4o) | Executou todas as atividades. | 1 |
+|  [Lucas Bandeira](https://github.com/Lucasbanmir)| Executou todas as atividades. | 1 |
+| [Vítor Melo](https://github.com/vitin-m) | Executou todas as atividades. | 1 |
+| [Wesley Vitor](https://github.com/alpha11000) | Executou todas as atividades. | 1 |
+| [Tabita Ribeiro](https://github.com/tabitaribeiro) | ... | - |
+
+## Sprint Review
+### Atividades Implementadas
+- [x] Integração do front-end Gerenciamento de Componentes com a API.
+- [x] Criação serviço de interpretação de string de busca.
+- [x] Configuração da API para o serviço de busca.
+- [x] Criação da interface de busca.
+- [ ] Criação da interface de componente.
+- [ ] Verificação de Compatibilidade.
+- [x] Criação da interface de seleção de componentes.
+- [ ] Criação do serviço de sugestão de componentes.
+- [ ] Criação de interface de componente.
+- [x] Configuração da API para serviço de sugestão de componentes.
+- [x] Criação do serviço de cadastro e acesso à usuários.
+- [ ] Configuração da API para operações com usuários.
+- [x] Criação de interface de cadastro e login de usuários.
+- [ ] Criação do serviço de gerenciamento de favoritos.
+- [ ] Configuração da API para o gerenciamento de favoritos.
+- [x] Criação de interface de gerenciamento de favoritos.
+
+## Sprint Retrospective
+### Problemas
+
+- Dificuldades de contornar problemas encontrados.
+
+
+### Padrões de Projeto Adotados
+- Factory, na instanciação de novos scrapers.
+- Unidade de Trabalho, em tratamentos de comandos e eventos.
+- Repositorio, na abstração de persistência e coleções.
+
 
