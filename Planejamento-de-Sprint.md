@@ -216,8 +216,7 @@
 - [ ] Verificação de Compatibilidade.
 - [x] Criação da interface de seleção de componentes.
 - [ ] Criação do serviço de sugestão de componentes.
-- [ ] Criação de interface de componente.
-- [x] Configuração da API para serviço de sugestão de componentes.
+- [ ] Configuração da API para serviço de sugestão de componentes.
 - [x] Criação do serviço de cadastro e acesso à usuários.
 - [ ] Configuração da API para operações com usuários.
 - [x] Criação de interface de cadastro e login de usuários.
